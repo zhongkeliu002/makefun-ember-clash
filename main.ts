@@ -1,15 +1,15 @@
-// Ember Clash — the hand-in program for the make.fun two-player fighting
-// game bounty (Node 22, standard library only). The game itself is this
-// directory's game/ folder: plain static files a desktop browser loads
-// offline (game/index.html and its ES modules, no library, no network
-// request). Ember (P1, flame red) fights Frost (P2, ice blue) on one
-// 1280x720 canvas: health bars, meter, jabs, roundhouses and fireballs,
-// blocking, rounds to a KO or a 60-second timer, best of 3. This program
-// copies game/ and screenshots/ from beside this file to /output and writes
-// /output/dossier.json, the summary the judge reads, with the vendored
-// make.fun library. The screenshots in screenshots/ are real renders of
-// the game's own ?shot=start|play|end scenes in headless Chromium, the
-// first by name the cover.
+// Ember Clash — hand-in program for the make.fun two-player fighting-game
+// bounty (Node 22, standard library only). The game lives in this
+// directory's game/ folder: plain static files a desktop browser opens
+// offline (game/index.html plus its ES modules; no library, no network).
+// Ember (P1, flame red) takes on Frost (P2, ice blue) on a single
+// 1280x720 canvas, with health bars, a meter, jabs, roundhouses and
+// fireballs, blocking, rounds that end on a KO or a 60-second timer, best
+// of 3. This program copies game/ and screenshots/ from beside this file
+// into /output and writes /output/dossier.json, the summary the judge
+// reads, using the vendored make.fun library. The screenshots in
+// screenshots/ are genuine renders of the game's own ?shot=start|play|end
+// scenes taken in headless Chromium, the first of them the cover.
 //
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
